@@ -1,4 +1,62 @@
-Welcome to the test wiki!
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Main.master.cs" Inherits="MasterPage_Main" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title></title>
+
+    <!-- Css -->
+    <link href="../Content/test.css" rel="stylesheet" />
+
+    <!-- Javascript JS -->
+    <script src="../Scripts/jquery-1.8.2.js"></script>
+    <script src="../Scripts/test.js"></script>
+
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <!-- JS function -->
+    <script type="text/javascript">
+        $(document).ready(function () { });
+
+        function showProgressBar() {
+            showProgress();
+            showMaskFrame();
+        }
+
+        function showProgress() {
+            var pWidth = $(document).width();
+            var pHeight = $(window).height();
+            var progress = $('#divProgress');
+            progress.css({ 'z-index': 999999, 'top': (pHeight / 2) - (progress.height() / 2), 'left': (pWidth / 2) - (progress.width() / 2) });
+            progress.show();
+        }
+
+        function showMaskFrame() {
+            var mWidth = $(window).width();
+            var mHeight = $(document).height();
+            var maskFrame = $('#divMaskFrame');
+            maskFrame.css({ 'z-index': 999999, 'opacity': 0.7, 'width': mWidth, 'height': mHeight });
+            maskFrame.show();
+        }
+    </script>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+        <div id="divProgress" style="text-align: center; display: none; position: fixed; top: 50%; left: 50%;">
+            <asp:Image ID="imgLoading" runat="server" ImageUrl="~/Images/loading.gif" />
+            <br />
+            <font color="#1B3563" size="2px">資料處理中</font>
+        </div>
+        <div id="divMaskFrame" style="background-color: #F2F4F7; display: none; left: 0px; position: absolute; top: 0px;" />
+    </form>
+</body>
+</html>
+
 
 <div>
         <asp:TextBox ID="TextBox1" runat="server" Visible="False"></asp:TextBox>
