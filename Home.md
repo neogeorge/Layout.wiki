@@ -1,3 +1,5 @@
+https://vbank.tcbank.com.tw/images/loading.gif
+
 <%@ Master Language="C#" AutoEventWireup="true" CodeFile="Main.master.cs" Inherits="MasterPage_Main" %>
 
 <!DOCTYPE html>
