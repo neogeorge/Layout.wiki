@@ -293,5 +293,5 @@
         <script src="../Scripts/morris-data.js"></script>*@
 
         @RenderSection("scripts", required: false)
-    >>>></body>
+    </body>
 </html>
