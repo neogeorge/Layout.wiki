@@ -105,7 +105,7 @@
                         <span class="icon-bar"></span>
                     </button>*@
                     <div class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
-                        <div style="color:white;font-size:15px;">選單</div>
+                        <div style="color:white;font-size:13px;">選單</div>
                     </div>
                     <a class="navbar-brand" href="#">FL五術命理(測試版)</a>
                 </div>
