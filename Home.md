@@ -5,20 +5,22 @@
         <meta charset="utf-8" />
         <title>@(ViewBag.Title != null ? ViewBag.Title : string.Empty)</title>
         <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+        @*<meta name="viewport" content="width=device-width, initial-scale=1">*@
+        <script type="text/javascript">
+            if (navigator.userAgent.match(/Android/i)
+              || navigator.userAgent.match(/webOS/i)
+              || navigator.userAgent.match(/iPhone/i)
+              || navigator.userAgent.match(/iPad/i)
+              || navigator.userAgent.match(/iPod/i)
+              || navigator.userAgent.match(/BlackBerry/i)
+              || navigator.userAgent.match(/Windows Phone/i)) {
+                document.write('<meta name="viewport" content="width=device-width, user-scalable=no" />');
+            }
+        </script>
+
         <meta name="description" content="">
         <meta name="author" content="">
-<script type="text/javascript">
-        if (navigator.userAgent.match(/Android/i)
-          || navigator.userAgent.match(/webOS/i)
-          || navigator.userAgent.match(/iPhone/i)
-          || navigator.userAgent.match(/iPad/i)
-          || navigator.userAgent.match(/iPod/i)
-          || navigator.userAgent.match(/BlackBerry/i)
-          || navigator.userAgent.match(/Windows Phone/i)) {
-            document.write('<meta name="viewport" content="width=device-width, user-scalable=no" />');
-        }
-    </script>
+
         <!-- Bootstrap Core CSS -->
         <link href="@Url.Content("~/Content/bootstrap.css")" rel="stylesheet" />
 
@@ -26,12 +28,12 @@
         <link href="@Url.Content("~/Content/sb-admin.css")" rel="stylesheet" />
 
         <!-- Morris Charts CSS -->
-        <link href="@Url.Content("~/Content/morris.css")" rel="stylesheet" />
+        @*<link href="@Url.Content("~/Content/morris.css")" rel="stylesheet" />*@
 
         <!-- Custom Fonts -->
-        <link href="@Url.Content("~/font-awesome/css/font-awesome.min.css")" rel="stylesheet" />
+        <link href="@Url.Content("~/Content/font-awesome/css/font-awesome.min.css")" rel="stylesheet" />
 
-        <script src="@Url.Content("~/Scripts/jquery-2.1.4.min.js")"></script>
+        <script src="@Url.Content("~/Scripts/jquery-2.1.3.js")"></script>
 
         <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
         <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
@@ -128,7 +130,7 @@
                                 <a href="#">
                                     <div class="media">
                                         <span class="pull-left">
-                                            <img class="media-object" src="http://placehold.it/50x50" alt="">
+                                            @*<img class="media-object" src="http://placehold.it/50x50" alt="">*@
                                         </span>
                                         <div class="media-body">
                                             <h5 class="media-heading">
@@ -144,7 +146,7 @@
                                 <a href="#">
                                     <div class="media">
                                         <span class="pull-left">
-                                            <img class="media-object" src="http://placehold.it/50x50" alt="">
+                                            @*<img class="media-object" src="http://placehold.it/50x50" alt="">*@
                                         </span>
                                         <div class="media-body">
                                             <h5 class="media-heading">
@@ -160,7 +162,7 @@
                                 <a href="#">
                                     <div class="media">
                                         <span class="pull-left">
-                                            <img class="media-object" src="http://placehold.it/50x50" alt="">
+                                            @*<img class="media-object" src="http://placehold.it/50x50" alt="">*@
                                         </span>
                                         <div class="media-body">
                                             <h5 class="media-heading">
@@ -234,10 +236,10 @@
                         <li>
                             <a href="@Url.Action("Index", "GMDK")"><i></i> 奇門遁甲</a>
                         </li>
-                        @*<li>
-                    <a href="tables.html"><i class="fa fa-fw fa-table"></i> Tables</a>
-                </li>
-                <li>
+                        <li>
+                            <a href="@Url.Action("Index", "PG")"><i"></i> 卜卦</a>
+                        </li>
+                @*<li>
                     <a href="forms.html"><i class="fa fa-fw fa-edit"></i> Forms</a>
                 </li>
                 <li>
@@ -295,10 +297,10 @@
 
 
         <!-- Bootstrap Core JavaScript -->
-        <script src="@Url.Content("~/Scripts/bootstrap.min.js")"></script>
+        <script src="@Url.Content("~/Scripts/bootstrap.js")"></script>
 
         <!-- Morris Charts JavaScript -->
-        <script src="@Url.Content("~/Scripts/raphael.min.js")"></script>
+        @*<script src="@Url.Content("~/Scripts/raphael.min.js")"></script>*@
         @*<script src="../Scripts/morris.min.js"></script>
         <script src="../Scripts/morris-data.js"></script>*@
 
